@@ -24,8 +24,8 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=cpp,ts&amp;theme=dark" />
-  <img src="https://skillicons.dev/icons?i=cpp,ts&amp;theme=light" alt="C++ and TypeScript" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://skillicons.dev/icons?i=cpp%2Cts&amp;theme=dark" />
+  <img src="https://skillicons.dev/icons?i=cpp%2Cts&amp;theme=light" alt="C++ and TypeScript" />
 </picture>
 
 </div>
@@ -35,12 +35,12 @@
 <div align="center">
 
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=114514xzx&amp;show_icons=true&amp;include_all_commits=true&amp;bg_color=145,131B30,202C4D,1A3449&amp;title_color=BCCBFF&amp;text_color=E9EEFF&amp;icon_color=84DCF3&amp;border_color=50678A&amp;border_radius=16" />
-  <img height="175" src="https://github-stats-extended.vercel.app/api?username=114514xzx&amp;show_icons=true&amp;include_all_commits=true&amp;bg_color=145,F8FBFF,E8ECFF,E4F7FA&amp;title_color=293F79&amp;text_color=283653&amp;icon_color=287CA7&amp;border_color=B8CBEA&amp;border_radius=16" alt="GitHub statistics" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api?username=114514xzx&amp;show_icons=true&amp;include_all_commits=true&amp;bg_color=145%2C131B30%2C202C4D%2C1A3449&amp;title_color=BCCBFF&amp;text_color=E9EEFF&amp;icon_color=84DCF3&amp;border_color=50678A&amp;border_radius=16" />
+  <img height="175" src="https://github-stats-extended.vercel.app/api?username=114514xzx&amp;show_icons=true&amp;include_all_commits=true&amp;bg_color=145%2CF8FBFF%2CE8ECFF%2CE4F7FA&amp;title_color=293F79&amp;text_color=283653&amp;icon_color=287CA7&amp;border_color=B8CBEA&amp;border_radius=16" alt="GitHub statistics" />
 </picture>
 <picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=114514xzx&amp;langs_count=5&amp;bg_color=145,131B30,202C4D,1A3449&amp;title_color=BCCBFF&amp;text_color=E9EEFF&amp;icon_color=84DCF3&amp;border_color=50678A&amp;border_radius=16" />
-  <img height="175" src="https://github-stats-extended.vercel.app/api/top-langs/?username=114514xzx&amp;langs_count=5&amp;bg_color=145,F8FBFF,E8ECFF,E4F7FA&amp;title_color=293F79&amp;text_color=283653&amp;icon_color=287CA7&amp;border_color=B8CBEA&amp;border_radius=16" alt="Most used languages" />
+  <source media="(prefers-color-scheme: dark)" srcset="https://github-stats-extended.vercel.app/api/top-langs/?username=114514xzx&amp;langs_count=5&amp;bg_color=145%2C131B30%2C202C4D%2C1A3449&amp;title_color=BCCBFF&amp;text_color=E9EEFF&amp;icon_color=84DCF3&amp;border_color=50678A&amp;border_radius=16" />
+  <img height="175" src="https://github-stats-extended.vercel.app/api/top-langs/?username=114514xzx&amp;langs_count=5&amp;bg_color=145%2CF8FBFF%2CE8ECFF%2CE4F7FA&amp;title_color=293F79&amp;text_color=283653&amp;icon_color=287CA7&amp;border_color=B8CBEA&amp;border_radius=16" alt="Most used languages" />
 </picture>
 
 </div>
