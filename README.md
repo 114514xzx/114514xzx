@@ -49,7 +49,7 @@
 
 <div align="center">
 
-<img width="480" src="./github-metrics.svg" alt="Isometric contribution calendar and language analysis" />
+<img width="760" src="./github-metrics.svg" alt="Isometric contribution calendar and language analysis" />
 
 </div>
 
