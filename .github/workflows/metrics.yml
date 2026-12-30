@@ -27,18 +27,54 @@ jobs:
           user: 114514xzx
           filename: github-metrics.svg
           base: ""
-          config_display: regular
-          config_padding: "0, 28 + 12%"
+          config_display: large
+          config_padding: "0, 8"
           config_animations: no
           extras_css: |
-            svg:root {
-              background: linear-gradient(145deg, #131b30, #1a3449);
-              border-radius: 16px;
-            }
             svg { color: #e3edff; }
             h2, h3 { color: #bccbff; font-weight: 600; }
             .field svg { fill: #88cde8; }
             .field.language.details small, small { color: #c1d0eb; }
+            .items-wrapper {
+              display: grid;
+              grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+              column-gap: 14px;
+              align-items: stretch;
+              box-sizing: border-box;
+              padding: 2px;
+            }
+            .metric-panel {
+              min-width: 0;
+              box-sizing: border-box;
+              padding: 12px 14px 10px;
+              background: linear-gradient(145deg, #131b30, #1a3449);
+              border: 1px solid #50678a;
+              border-radius: 16px;
+              overflow: hidden;
+            }
+            .metric-panel > h2 { margin: 0 0 8px; }
+            .calendar-panel > svg[version="1.1"] {
+              display: block;
+              width: 100%;
+              height: auto;
+              margin-top: 0 !important;
+            }
+            .language-panel svg.bar { width: 100%; }
+            .language-panel .column { width: 100%; }
+            .stats-grid {
+              display: grid;
+              grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+              gap: 8px;
+              margin-top: 16px;
+              padding-top: 8px;
+              border-top: 1px solid #50678a88;
+            }
+            .stats-grid .field {
+              white-space: normal;
+              margin-left: 0;
+              margin-right: 0;
+              font-size: 13px;
+            }
             path[fill="#ebedf0"] {
               fill: #283950;
               stroke: #425a77;
@@ -48,6 +84,44 @@ jobs:
             path[fill="#40c463"] { fill: #6aaaf0; }
             path[fill="#30a14e"] { fill: #6687e8; }
             path[fill="#216e39"] { fill: #8278e7; }
+          extras_js: |
+            const root = document.querySelector(".items-wrapper");
+            const parts = [...root.children].filter(el => el.tagName.toLowerCase() === "section");
+            const calendar = parts.find(el => el.querySelector(':scope > svg[version="1.1"]'));
+            const langTitle = parts.find(el => el.querySelector(":scope > h2")?.textContent.includes("Languages"));
+            const langBody = parts.find(el => el.querySelector(":scope > h3")?.textContent.includes("Most used languages"));
+            if (calendar && langTitle && langBody) {
+              const create = (tag, css) => {
+                const el = document.createElementNS("http://www.w3.org/1999/xhtml", tag);
+                el.className = css;
+                return el;
+              };
+              const row = calendar.querySelector(":scope > .row");
+              const chart = calendar.querySelector(':scope > svg[version="1.1"]');
+              const stats = row?.querySelector(":scope > section:last-child");
+              const panel = create("section", "metric-panel language-panel");
+              const grid = create("div", "stats-grid");
+              if (stats) {
+                let group;
+                for (const child of [...stats.children]) {
+                  if (child.tagName.toLowerCase() === "h3" || !group) {
+                    group = create("div", "stat-group");
+                    grid.append(group);
+                  }
+                  group.append(child);
+                }
+              }
+              const bar = langBody.querySelector("svg.bar");
+              if (bar) {
+                bar.setAttribute("viewBox", "0 0 460 8");
+                bar.style.width = "100%";
+              }
+              calendar.classList.add("metric-panel", "calendar-panel");
+              chart.style.marginTop = "0";
+              if (row) row.remove();
+              panel.append(langTitle, langBody, grid);
+              root.replaceChildren(calendar, panel);
+            }
           plugin_isocalendar: yes
           plugin_isocalendar_duration: full-year
           plugin_languages: yes
