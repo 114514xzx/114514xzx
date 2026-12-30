@@ -20,7 +20,7 @@
 
 <div align="center">
 
-<img src="https://skillicons.dev/icons?i=c,cpp,qt,cmake,vscode,git,github&theme=dark" alt="C, C++, Qt, CMake, VS Code, Git and GitHub" />
+<img src="https://skillicons.dev/icons?i=cpp,ts&theme=dark" alt="C++ and TypeScript" />
 
 </div>
 
