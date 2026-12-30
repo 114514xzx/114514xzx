@@ -27,7 +27,27 @@ jobs:
           user: 114514xzx
           filename: github-metrics.svg
           base: ""
-          config_display: columns
+          config_display: regular
+          config_padding: "0, 28 + 12%"
+          config_animations: no
+          extras_css: |
+            svg:root {
+              background: linear-gradient(145deg, #131b30, #1a3449);
+              border-radius: 16px;
+            }
+            svg { color: #e3edff; }
+            h2, h3 { color: #bccbff; font-weight: 600; }
+            .field svg { fill: #88cde8; }
+            .field.language.details small, small { color: #c1d0eb; }
+            path[fill="#ebedf0"] {
+              fill: #283950;
+              stroke: #425a77;
+              stroke-width: .055;
+            }
+            path[fill="#9be9a8"] { fill: #9edbff; }
+            path[fill="#40c463"] { fill: #6aaaf0; }
+            path[fill="#30a14e"] { fill: #6687e8; }
+            path[fill="#216e39"] { fill: #8278e7; }
           plugin_isocalendar: yes
           plugin_isocalendar_duration: full-year
           plugin_languages: yes
